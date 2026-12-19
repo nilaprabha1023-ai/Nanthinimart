@@ -12,6 +12,7 @@ const products=[
 ['Poha','Rice & Grains','500 g',3.49,'#e0d4b3','#c4ab76'],
 ['Besan Flour','Flours','500 g',3.99,'#e4c78b','#c59943'],
 ['Masoor Dal','Pulses','1 kg',5.29,'#e2ab87','#ca6940']];
+['Horse Gram','Pulses','1 kg',5.29,'#e2ab87','#ca6940']];
 products.push(
 ['Organic Turmeric Powder','Spices','100 g',4.99,'#e6c870','#dba414','organic'],
 ['Organic Basmati Rice','Rice & Grains','2 kg',16.99,'#dcd1a9','#c0a874','organic'],
